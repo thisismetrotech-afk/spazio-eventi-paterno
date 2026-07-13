@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Libre+Caslon+Display:ital@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Libre Caslon Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-carta: #FBFAF7;
+  --color-carta-scura: #F1EDE4;
+  --color-inchiostro: #1C1A17;
+  --color-inchiostro-tenue: #726B60;
+  --color-pietra: #DAD3C6;
+  --color-verde-pino: #3F4A3A;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-carta);
+  color: var(--color-inchiostro);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom smooth transitions for lightboxes or other elements if needed */
+.transition-all-custom {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom Ken Burns zoom effect */
+@keyframes kenburns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+.animate-kenburns {
+  animation: kenburns 12s ease-out forwards;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Spazio Eventi",
+  "description": "Sito web elegante, minimale e lussuoso per Spazio Eventi, sala per feste e ricorrenze private a Paternò, Sicilia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
